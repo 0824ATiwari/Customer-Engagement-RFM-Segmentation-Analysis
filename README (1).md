@@ -99,6 +99,9 @@ The full pipeline covers data quality assessment, feature engineering, quantile-
 - **Churn classifier** — Binary classifier trained on RFM + demographic features
 - **A/B test design** — Validate whether the loyalty subscription program causally drives engagement vs. simply attracting already-engaged customers
 
+
+##find the csv here- https://github.com/0824ATiwari/Customer-Engagement-RFM-Segmentation-Analysis/blob/main/customer_rfm_profile.csv
+
 ## Skills Demonstrated
 
 `Data Cleaning` · `Exploratory Data Analysis` · `Feature Engineering` · `Customer Segmentation` · `RFM Analysis` · `SQL Window Functions` · `PostgreSQL` · `Python (Pandas, NumPy, Matplotlib, Seaborn)` · `Power BI` · `DAX` · `Business Intelligence` · `CRM Analytics` · `Retention Analytics` · `Data Storytelling`
